@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+    <Settings>
+        <Setting Name="SampleBool1" Type="bool" Value="true"/>
+        <Setting Name="SampleRangeFloat1" Type="float" Value="0.9" Min="0" Max="1" Steps="11"/>
+        <Setting Name="SampleRangeInt1" Type="int" Value="40" Min="0" Max="100" Steps="21"/>
+        <Setting Name="SampleFloat1" Type="single" Value="30"/>
+        <Setting Name="SampleInt1" Type="int" Value="200"/>
+        <Setting Name="SampleString" Type="string" Value="help"/>
+        <Setting Name="SampleHiddenString" Type="string" Value="ConsoleOnly" ReadOnly="false" AllowChangesWhileExecuting="false"
+		NetSync="ServerAuthority" ShowInMenus="false"/>
+        <Setting Name="SampleDropDown" Type="List<string>">
+            <Value>
+                <List>
+                    <Item Name="SelOne" Value="1"/>
+                    <Item Value="3"/>
+                    <Item Value="4"/>
+                </List>
+            </Value>
+        </Setting>
+    </Settings>
+    <Profiles>
+        <Profile Name="Profile1Easy">
+            <SettingValue Name="SampleBool1" Value="false"/>
+            <SettingValue Name="SampleRangeFloat1" Value="0.5"/>
+            <SettingValue Name="SampleRangeInt1" Value="60"/>
+            <SettingValue Name="SampleFloat1" Value="25"/>
+            <SettingValue Name="SampleInt1" Value="150"/>
+        </Profile>
+    </Profiles>
+</Configuration>
